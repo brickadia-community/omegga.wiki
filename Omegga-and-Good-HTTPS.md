@@ -55,6 +55,10 @@ Delete `/etc/nginx/sites-enabled/default` if you haven't already and `service ng
 
 Make sure you have ports `80` and `443` forwarded/open on firewall for your server. Do not bother port forwarding `8080` unless you are troubleshooting.
 
+Before you can run certbot, you need to make sure nginx is working. Visit `https://OMEGGA.YOURDOMAIN.COM` and check if it has insecure certificate.
+
+You can check if nginx has any errors by `cat /var/log/nginx/error.log`
+
 Follow [certbot instructions](https://certbot.eff.org/instructions) for nginx and run `certbot --nginx` when you are ready.
 
 You should be able to access the omegga web ui from `https://OMEGGA.YOURDOMAIN.COM`!

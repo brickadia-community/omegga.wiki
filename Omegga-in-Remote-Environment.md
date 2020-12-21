@@ -9,7 +9,7 @@ If you don't already have SSH access, it's easy to setup. These instructions sho
     3. `ssh user@remoteip` (ssh in)
     4. `sudo nano /etc/ssh/sshd_config` (modify the ssh server config file)
 
-Disable in your `/etc/ssh/sshd_config`, it's advised to set `PasswordAuthentication no` and `UsePAM no` to prevent people from getting access.
+Disable in your `/etc/ssh/sshd_config`, it's advised to set `PasswordAuthentication no` and `UsePAM no` to prevent people from getting access by guessing passwords. You may need to manually copy future ssh public keys or temporarily disable this to gain access again from another PC.
 
 If you want, change `Port 22` to a different port (may need to remove `#` from the beginning of the line)
 

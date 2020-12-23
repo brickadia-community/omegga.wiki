@@ -24,7 +24,7 @@ The following fields, methods, and events are available to `omegga.plugin.js` pl
         * [.stop()](#Omegga+stop) ⇒ <code>Promise</code>
         * [.copyAuthFiles()](#Omegga+copyAuthFiles)
         * [.broadcast(...messages)](#Omegga+broadcast)
-        * [.whisper(...target)](#Omegga+whisper)
+        * [.whisper(target, ...messages)](#Omegga+whisper)
         * [.getPlayers()](#Omegga+getPlayers) ⇒ <code>players</code>
         * [.getRoleSetup()](#Omegga+getRoleSetup) ⇒ <code>object</code>
         * [.getRoleAssignments()](#Omegga+getRoleAssignments) ⇒ <code>object</code>
@@ -131,8 +131,8 @@ all messages longer than 512 characters are deleted automatically, though omegga
 
 <a name="Omegga+whisper"></a>
 
-### omegga.whisper(...target)
-whisper messages to chat
+### omegga.whisper(target, ...messages)
+whisper messages to a target
 messages are broken by new line
 multiple arguments are additional lines
 all messages longer than 512 characters are deleted automatically, though omegga wouldn't have sent them anyway
@@ -141,7 +141,8 @@ all messages longer than 512 characters are deleted automatically, though omegga
 
 | Param | Type | Description |
 | --- | --- | --- |
-| ...target | <code>messages</code> | unescaped chat messages to send. may need to wrap messages with quotes |
+| target | <code>String, Object</code> | a player object or player identifier |
+| ...messages | <code>messages</code> | unescaped chat messages to send. may need to wrap messages with quotes |
 
 <a name="Omegga+getPlayers"></a>
 

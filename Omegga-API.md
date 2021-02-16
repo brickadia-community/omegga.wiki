@@ -6,3 +6,4 @@ The following fields, methods, and events are available to `omegga.plugin.js` an
 * [Player API](./Omegga-Player-API)
 * [Events API](./Omegga-Events-API)
 * [BRS-JS SaveData](https://github.com/Meshiest/brs-js#save-object)
+* [Console Log Parsing](./Log-Parsing)

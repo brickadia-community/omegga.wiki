@@ -34,7 +34,7 @@ Omegga operates by reading console logs and emitting events. Plugins can hook th
 
 The [Omegga](./Omegga-Server-API) object is an EventListener that has an `Omegga.on('event', fn)` method that returns an `Omegga` so it can be chained.
 
-To deregister an event, 
+To deregister an event, use `Omegga.removeAllListeners('name')` or `Omegga.off('name', fn)`. **Be careful running `Omegga.removeAllListeners()` on non-cmd events as it has the potential to deregister core events**
 
 Here is an example event handler run when the server starts.
 

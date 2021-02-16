@@ -12,3 +12,6 @@ Omegga is a [Brickadia](https://brickadia.com/) server wrapper for automated con
     * [API](./Omegga-API)
     * [Events](./Omegga-Events-API)
   * Contributing [missing link]
+* Tutorials
+  * [Running remotely](./Omegga-in-Remote-Environment) - Access files on your server easier
+  * [Setting up remote Web UI](./Omegga-and-Good-HTTPS) - Helps you setup the Web UI at omegga.yourDomain.com

@@ -10,4 +10,5 @@ Omegga is a [Brickadia](https://brickadia.com/) server wrapper for automated con
 * Development [missing link]
   * Omegga Internals [missing link]
     * [API](./Omegga-API)
+    * [Events](./Omegga-Events-API)
   * Contributing [missing link]

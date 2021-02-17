@@ -97,6 +97,8 @@ Check out the [commandInjector](https://github.com/brickadia-community/omegga/bl
 
 The following is the result of the console command: `GetAll BP_Ruleset_C MemberStates`
 
+**Note:** the two spaces before `  0:` and `  1:` are _tabs_ in the game output.
+
     [2021.02.16-23.53.27:331][701]0) BP_Ruleset_C /Game/Maps/Plate/Plate.Plate:PersistentLevel.BP_Ruleset_C_2147482516.MemberStates =
     [2021.02.16-23.53.27:331][701]  0: BP_PlayerState_C'/Game/Maps/Plate/Plate.Plate:PersistentLevel.BP_PlayerState_C_2147482508'
     [2021.02.16-23.53.27:331][701]  1: BP_PlayerState_C'/Game/Maps/Plate/Plate.Plate:PersistentLevel.BP_PlayerState_C_2147482402'

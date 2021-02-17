@@ -121,7 +121,7 @@ Matchers are used by Omegga to trigger events. You can find the matchers omegga 
 
 These are less useful for plugins that use existing triggers and more useful for adding new core features to Omegga.
 
-### `Omegga.addMatcher(pattern, options) -> deregister function`
+### `Omegga.addMatcher(pattern, callback) -> deregister function`
 
 ### Arguments
 

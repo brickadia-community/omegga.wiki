@@ -1,10 +1,5 @@
 # Running Omegga
 
-## Contents
-
-* [Running](#running)
-* [Updating](#updating)
-
 ## Running
 
 It's recommend to create a folder first *before* starting your server:

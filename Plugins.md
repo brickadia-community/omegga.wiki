@@ -89,7 +89,9 @@ Every plugin requires a `doc.json` file to document which briefly describes the 
 
 ## Plugin Config
 
-This is an example config section of a `doc.json`. The web ui provides an interface for editing these configs.
+The web ui provides an interface for editing plugin configs. At the moment, there is no other official way of modifying plugin configs.
+
+Below is an example config section of a `doc.json` file.
 
 ```json
   "config": {

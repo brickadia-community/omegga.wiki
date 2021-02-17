@@ -11,4 +11,4 @@ Narrow down where the issue might be with the following options:
     1. Set your WSL to WSL 2
     2. `npm i -g omegga`
     3. Set your WSL back to WSL 1
-
+* If a plugin fails to update and it has a `package-lock.json` file, yell at the plugin developer to update the `package-lock.json` file before pushing an update.

@@ -6,10 +6,10 @@ Omegga is a [Brickadia](https://brickadia.com/) server wrapper for automated con
   * [Running and Updating](./Running)
   * [Troubleshooting Guide](./Troubleshooting)
   * [Uninstalling](./Uninstalling)
-* Plugins [missing link]
+* [Plugins](./Plugins)
   * [Install and Update Plugins](./Plugin-Installation)
   * Develop Plugins [missing link]
-  * Browse Plugins [missing link]
+  * See the #finished-plugins discord channel for a list of finished plugins
 * Development [missing link]
   * Omegga Internals [missing link]
     * [API](./Omegga-API)

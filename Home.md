@@ -4,6 +4,7 @@ Omegga is a [Brickadia](https://brickadia.com/) server wrapper for automated con
 
 * [Install Omegga](./Installation)
   * [Run Omegga](./Running)
+  * [Troubleshooting Guide](./Troubleshooting)
 * Plugins [missing link]
   * Install Plugins [missing link]
   * Develop Plugins [missing link]
